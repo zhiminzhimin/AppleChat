@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色模式：同名的浅色值在此覆盖 -->
+    <color name="bg">#0F0F12</color>
+    <color name="bg_top">#1C1C20</color>
+    <color name="bg_bottom">#0A0A0D</color>
+    <color name="surface">#1C1C20</color>
+    <color name="surface_2">#242428</color>
+    <color name="surface_3">#2E2E33</color>
+
+    <!-- 文字 -->
+    <color name="text_primary">#F2F2F7</color>
+    <color name="text_secondary">#9E9EA3</color>
+    <color name="text_tertiary">#6E6E73</color>
+
+    <!-- 分隔线 -->
+    <color name="separator">#2C2C30</color>
+
+    <!-- 强调色：亮蓝（深色下更亮） -->
+    <color name="accent">#3B9BFF</color>
+    <color name="accent_pressed">#5FADFF</color>
+    <color name="accent_soft">#12314F</color>
+
+    <!-- 语义色 -->
+    <color name="green">#30D158</color>
+    <color name="red">#FF453A</color>
+    <color name="orange">#FF9F0A</color>
+
+    <!-- 气泡 -->
+    <color name="bubble_me">#3B9BFF</color>
+    <color name="bubble_me_text">#FFFFFF</color>
+    <color name="bubble_ai">#242428</color>
+    <color name="bubble_ai_text">#F2F2F7</color>
+
+    <!-- 阴影/玻璃 -->
+    <color name="shadow">#33000000</color>
+    <color name="glass">#B31C1C20</color>
+</resources>
