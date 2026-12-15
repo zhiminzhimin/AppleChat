@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="@dimen/space_2"
+        android:paddingEnd="@dimen/space_2"
+        android:background="@drawable/bg_glass">
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="‹"
+            android:textColor="@color/accent"
+            android:textSize="32sp"
+            android:paddingStart="4dp"
+            android:paddingEnd="12dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎨 个性化"
+            android:textAppearance="@style/TextBody"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/margin_screen">
+
+            <!-- 主题预设（解锁后永久有效） -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="气泡主题（经典蓝免费 · 其余 10 稚币解锁后永久有效）"
+                android:textAppearance="@style/TextSection" />
+            <LinearLayout
+                android:id="@+id/themesBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <!-- 气泡颜色自定义 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:padding="@dimen/space_2"
+                android:layout_marginTop="@dimen/space_3">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="我的气泡颜色"
+                    android:textAppearance="@style/TextSection" />
+                <LinearLayout
+                    android:id="@+id/bubbleMeBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_2"
+                    android:text="对方气泡颜色"
+                    android:textAppearance="@style/TextSection" />
+                <LinearLayout
+                    android:id="@+id/bubbleAiBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal" />
+                <TextView
+                    android:id="@+id/btnBubbleReset"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="↺ 恢复主题默认"
+                    android:textColor="@color/accent"
+                    android:textAppearance="@style/TextCaption"
+                    android:padding="4dp"
+                    android:background="?android:attr/selectableItemBackground" />
+            </LinearLayout>
+
+            <!-- 聊天背景（仅群聊 / 私聊） -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:padding="@dimen/space_2"
+                android:layout_marginTop="@dimen/space_2">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="💬 聊天背景"
+                    android:textAppearance="@style/TextSection" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="只作用于群聊和私聊窗口"
+                    android:textAppearance="@style/TextCaption"
+                    android:textSize="11sp" />
+                <LinearLayout
+                    android:id="@+id/wallpaperBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal" />
+                <TextView
+                    android:id="@+id/btnWallpaperPick"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="🖼️ 选背景图（可裁剪旋转）"
+                    android:textColor="@color/accent"
+                    android:textAppearance="@style/TextCaption"
+                    android:padding="4dp"
+                    android:background="?android:attr/selectableItemBackground" />
+            </LinearLayout>
+
+            <!-- 全局背景（主页 / 朋友圈 / 我的 / 广场等） -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:padding="@dimen/space_2"
+                android:layout_marginTop="@dimen/space_2">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🌐 全局背景"
+                    android:textAppearance="@style/TextSection" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="作用于所有主页面，与聊天背景互不影响"
+                    android:textAppearance="@style/TextCaption"
+                    android:textSize="11sp" />
+                <LinearLayout
+                    android:id="@+id/globalBgBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal" />
+                <TextView
+                    android:id="@+id/btnGlobalBgPick"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="🌐 选全局背景（可裁剪旋转）"
+                    android:textColor="@color/accent"
+                    android:textAppearance="@style/TextCaption"
+                    android:padding="4dp"
+                    android:background="?android:attr/selectableItemBackground" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:gravity="center"
+                android:textAppearance="@style/TextCaption" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
