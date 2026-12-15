@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 用于给 View 打标记（例如记录已应用的全局背景，避免重复解码） -->
+    <item name="bg_tag" type="id" />
+</resources>
