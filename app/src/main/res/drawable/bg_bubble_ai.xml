@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 对方气泡：左上角收尖（指向头像），带柔和阴影 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="1dp" android:top="2dp" android:right="1dp" android:bottom="3dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/bubble_ai" />
+            <corners
+                android:topLeftRadius="4dp"
+                android:topRightRadius="@dimen/radius_bubble"
+                android:bottomRightRadius="@dimen/radius_bubble"
+                android:bottomLeftRadius="@dimen/radius_bubble" />
+            <stroke android:width="0.5dp" android:color="@color/separator" />
+        </shape>
+    </item>
+</layer-list>
