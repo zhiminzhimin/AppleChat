@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rowRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingTop="7dp"
+    android:paddingBottom="7dp">
+
+    <!-- 左侧列：昵称在头像上方 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="start">
+
+        <TextView
+            android:id="@+id/tvNickAbove"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+            android:layout_marginBottom="3dp"
+            android:maxWidth="72dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/text_secondary"
+            android:textSize="11sp"
+            android:visibility="gone" />
+
+        <FrameLayout
+            android:id="@+id/avatarBoxL"
+            android:layout_width="@dimen/avatar_small"
+            android:layout_height="@dimen/avatar_small">
+
+            <TextView
+                android:id="@+id/tvAvatar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_avatar_ai"
+                android:gravity="center"
+                android:text="🤖"
+                android:textSize="18sp" />
+
+            <ImageView
+                android:id="@+id/ivAvatarL"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:background="@drawable/bg_avatar_ring"
+                android:padding="1.5dp"
+                android:clipToOutline="true"
+                android:contentDescription="对方头像"
+                android:visibility="gone" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/msgBox"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="8dp">
+
+        <!-- 引用预览（在被引用消息气泡上方） -->
+        <LinearLayout
+            android:id="@+id/quoteBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@null"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="2dp"
+            android:paddingBottom="4dp"
+            android:layout_marginBottom="2dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvQuoteNick"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/accent"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="end" />
+
+            <TextView
+                android:id="@+id/tvQuoteContent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp"
+                android:maxLines="2"
+                android:ellipsize="end" />
+        </LinearLayout>
+
+        <!-- 文本 / 语音气泡 -->
+        <TextView
+            android:id="@+id/tvBubble"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_bubble_ai"
+            android:paddingStart="13dp"
+            android:paddingEnd="13dp"
+            android:paddingTop="9dp"
+            android:paddingBottom="9dp"
+            android:textColor="@color/bubble_ai_text"
+            android:textSize="@dimen/text_body"
+            android:lineSpacingExtra="3dp"
+            android:textIsSelectable="false" />
+
+        <!-- 图片 / 视频封面 -->
+        <ImageView
+            android:id="@+id/ivMedia"
+            android:layout_width="220dp"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:maxHeight="300dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/bg_media"
+            android:contentDescription="媒体消息"
+            android:visibility="gone" />
+
+        <!-- 视频播放角标 -->
+        <TextView
+            android:id="@+id/tvPlay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="▶"
+            android:textColor="@android:color/white"
+            android:textSize="34sp"
+            android:shadowColor="#80000000"
+            android:shadowRadius="6"
+            android:visibility="gone" />
+
+        <!-- 稚币红包 / 转账卡片 -->
+        <LinearLayout
+            android:id="@+id/rpBox"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_redpacket"
+            android:padding="14dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvRpTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🧧 稚币红包"
+                android:textColor="@android:color/white"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvRpNote"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="#CCFFFFFF"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvRpStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="#E6FFFFFF"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvMsgTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end|center_vertical"
+        android:layout_marginStart="6dp"
+        android:layout_marginEnd="6dp"
+        android:textColor="#AAAAAA"
+        android:textSize="10sp"
+        android:visibility="gone" />
+
+    <View
+        android:id="@+id/spacer"
+        android:layout_width="0dp"
+        android:layout_height="1dp" />
+
+    <!-- 我的头像（右侧，微信式） -->
+    <FrameLayout
+        android:id="@+id/avatarBoxR"
+        android:layout_width="@dimen/avatar_small"
+        android:layout_height="@dimen/avatar_small"
+        android:layout_marginStart="8dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvAvatarMe"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_avatar_me"
+            android:gravity="center"
+            android:text="🙂"
+            android:textSize="18sp" />
+
+        <ImageView
+            android:id="@+id/ivAvatarMe"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:background="@drawable/bg_avatar_me"
+            android:contentDescription="我的头像"
+            android:visibility="gone" />
+    </FrameLayout>
+</LinearLayout>
