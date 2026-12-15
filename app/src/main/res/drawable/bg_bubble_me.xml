@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 我的气泡：右上角收尖 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="1dp" android:top="2dp" android:right="1dp" android:bottom="3dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/bubble_me" />
+            <corners
+                android:topLeftRadius="@dimen/radius_bubble"
+                android:topRightRadius="4dp"
+                android:bottomRightRadius="@dimen/radius_bubble"
+                android:bottomLeftRadius="@dimen/radius_bubble" />
+        </shape>
+    </item>
+</layer-list>
