@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">密聊</string>
+
+    <!-- 会话列表 -->
+    <string name="nav_messages">消息</string>
+    <string name="nav_settings">设置</string>
+    <string name="search_hint">搜索会话</string>
+    <string name="new_chat">新对话</string>
+    <string name="empty_hint">还没有会话</string>
+    <string name="empty_sub">点右上角 + 开始一段新对话</string>
+    <string name="no_config">还没配置模型</string>
+    <string name="no_config_sub">去设置里填 API 地址和密钥，就能开始聊天</string>
+
+    <!-- 聊天 -->
+    <string name="chat_hint">发消息…</string>
+    <string name="send">发送</string>
+    <string name="chat_empty">说点什么吧</string>
+    <string name="thinking">正在思考…</string>
+
+    <!-- 设置 -->
+    <string name="settings_title">模型设置</string>
+    <string name="api_base">API 地址</string>
+    <string name="api_base_hint">https://api.openai.com/v1</string>
+    <string name="api_key">API 密钥</string>
+    <string name="api_key_hint">sk-…</string>
+    <string name="model_name">模型名称</string>
+    <string name="model_hint">gpt-4o-mini</string>
+    <string name="system_prompt">系统提示词（可选）</string>
+    <string name="system_prompt_hint">你是一个有帮助的助手…</string>
+    <string name="temperature">创造性 (temperature)</string>
+    <string name="save">保存</string>
+    <string name="saved">已保存</string>
+    <string name="test_connection">测试连接</string>
+    <string name="testing">测试中…</string>
+    <string name="test_ok">连接成功</string>
+    <string name="test_fail">连接失败</string>
+    <string name="clear_chat">清空当前对话</string>
+    <string name="about">关于</string>
+    <string name="about_text">密聊 · 匿名畅聊，和喜欢的人说喜欢的事</string>
+</resources>
