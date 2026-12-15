@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="@dimen/space_2"
+        android:paddingEnd="@dimen/space_2"
+        android:background="@drawable/bg_glass">
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="‹"
+            android:textColor="@color/accent"
+            android:textSize="32sp"
+            android:paddingStart="4dp"
+            android:paddingEnd="12dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="开发者选项"
+            android:textAppearance="@style/TextBody"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- 密码门 -->
+    <LinearLayout
+        android:id="@+id/gateBox"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="@dimen/space_4">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔒"
+            android:textSize="48sp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:text="请输入开发者密码"
+            android:textAppearance="@style/TextSection" />
+        <EditText
+            android:id="@+id/etPwd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:hint="密码"
+            android:inputType="textPassword"
+            android:singleLine="true"
+            style="@style/Input" />
+        <Button
+            android:id="@+id/btnUnlock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:text="进入"
+            style="@style/PrimaryButton" />
+        <TextView
+            android:id="@+id/tvGateStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_1"
+            android:textAppearance="@style/TextCaption" />
+    </LinearLayout>
+
+    <!-- 管理面板 -->
+    <ScrollView
+        android:id="@+id/panelBox"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:visibility="gone">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/margin_screen">
+
+            <!-- 审核员管理 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:padding="@dimen/space_2"
+                android:layout_marginTop="@dimen/space_3">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🛡️ 审核员管理"
+                    android:textAppearance="@style/TextSection" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:text="审核员有独立称号，可删除任何帖子、禁言或封禁用户"
+                    android:textAppearance="@style/TextCaption" />
+                <EditText
+                    android:id="@+id/etModUid"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:hint="输入用户编号，如 508192"
+                    android:inputType="number"
+                    android:background="@drawable/bg_input"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="10dp" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="@dimen/space_1">
+                    <Button
+                        android:id="@+id/btnModSet"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="🛡️ 设为审核员"
+                        android:background="@drawable/bg_button_primary"
+                        android:textColor="@android:color/white" />
+                    <Button
+                        android:id="@+id/btnModClear"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:text="取消审核员"
+                        android:background="@drawable/bg_input"
+                        android:textColor="@color/text_secondary" />
+                </LinearLayout>
+                <TextView
+                    android:id="@+id/tvModList"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:textAppearance="@style/TextCaption" />
+            </LinearLayout>
+
+            <!-- 吧申请审核 -->
+            <Button
+                android:id="@+id/btnBarReview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:text="🏠 吧申请审核"
+                android:background="@drawable/bg_input"
+                android:textColor="@color/accent" />
+
+            <!-- 全员广播 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:padding="@dimen/space_2"
+                android:layout_marginTop="@dimen/space_3">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📢 全员广播"
+                    android:textAppearance="@style/TextSection" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:text="推送后所有用户的主页顶部都会显示这条公告"
+                    android:textAppearance="@style/TextCaption" />
+                <EditText
+                    android:id="@+id/etBroadcast"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:hint="输入广播内容，例如：今晚 20:00 服务器维护"
+                    android:minLines="2"
+                    android:maxLines="4"
+                    android:gravity="top"
+                    style="@style/Input" />
+                <Button
+                    android:id="@+id/btnBroadcast"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:text="推送给全体用户"
+                    style="@style/SecondaryButton" />
+            </LinearLayout>
+
+            <!-- 稚币发放 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:padding="@dimen/space_2"
+                android:layout_marginTop="@dimen/space_3">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="💰 稚币发放"
+                    android:textAppearance="@style/TextSection" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:text="给用户发放或回收稚币（回收填负数），发放后立即到账"
+                    android:textAppearance="@style/TextCaption" />
+                <EditText
+                    android:id="@+id/etMintUid"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:hint="用户编号（6 位数字）"
+                    android:inputType="number"
+                    android:singleLine="true"
+                    style="@style/Input" />
+                <EditText
+                    android:id="@+id/etMintAmount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:hint="金额，如 100（回收填 -50）"
+                    android:inputType="numberSigned"
+                    android:singleLine="true"
+                    style="@style/Input" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:orientation="horizontal">
+                    <Button
+                        android:id="@+id/btnMintOne"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="发给该用户"
+                        style="@style/SecondaryButton" />
+                    <Button
+                        android:id="@+id/btnMintAll"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="8dp"
+                        android:text="发给全体用户"
+                        style="@style/SecondaryButton" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- 版本发布 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:padding="@dimen/space_2"
+                android:layout_marginTop="@dimen/space_3">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📦 版本发布"
+                    android:textAppearance="@style/TextSection" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:text="上传 APK 安装包并填写版本号，发布后全体用户会收到更新提醒"
+                    android:textAppearance="@style/TextCaption" />
+                <TextView
+                    android:id="@+id/btnPickApk"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:padding="14dp"
+                    android:gravity="center"
+                    android:text="📂 选择 APK 安装包"
+                    android:textColor="@color/accent"
+                    android:textAppearance="@style/TextBody"
+                    android:background="@drawable/bg_input" />
+                <TextView
+                    android:id="@+id/tvApkStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textAppearance="@style/TextCaption" />
+                <EditText
+                    android:id="@+id/etVerCode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:hint="版本号（数字，如 11）"
+                    android:inputType="number"
+                    android:singleLine="true"
+                    style="@style/Input" />
+                <EditText
+                    android:id="@+id/etVerName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:hint="版本名（如 1.11）"
+                    android:singleLine="true"
+                    style="@style/Input" />
+                <EditText
+                    android:id="@+id/etVerNote"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:hint="更新说明（可选）"
+                    android:minLines="2"
+                    android:maxLines="3"
+                    android:gravity="top"
+                    style="@style/Input" />
+                <Button
+                    android:id="@+id/btnRelease"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1"
+                    android:text="📢 发布并提醒全员更新"
+                    style="@style/PrimaryButton" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_3"
+                android:text="用户管理"
+                android:textAppearance="@style/TextSection" />
+            <LinearLayout
+                android:id="@+id/usersBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:padding="@dimen/space_2"
+                android:layout_marginTop="@dimen/space_1" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
