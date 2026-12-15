@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 8pt 网格 -->
+    <dimen name="space_1">8dp</dimen>
+    <dimen name="space_2">16dp</dimen>
+    <dimen name="space_3">24dp</dimen>
+    <dimen name="space_4">32dp</dimen>
+    <dimen name="space_5">40dp</dimen>
+
+    <!-- 安全边距 -->
+    <dimen name="margin_screen">20dp</dimen>
+
+    <!-- 圆角 -->
+    <dimen name="radius_card">18dp</dimen>
+    <dimen name="radius_widget">22dp</dimen>
+    <dimen name="radius_bubble">18dp</dimen>
+    <dimen name="radius_input">14dp</dimen>
+    <dimen name="radius_pill">999dp</dimen>
+
+    <!-- 字号 -->
+    <dimen name="text_title">28sp</dimen>
+    <dimen name="text_section">20sp</dimen>
+    <dimen name="text_body">16sp</dimen>
+    <dimen name="text_caption">13sp</dimen>
+    <dimen name="text_tiny">11sp</dimen>
+
+    <!-- 头像 -->
+    <dimen name="avatar">48dp</dimen>
+    <dimen name="avatar_small">40dp</dimen>
+</resources>
