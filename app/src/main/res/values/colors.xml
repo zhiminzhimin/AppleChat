@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 近灰中性色阶（浅色模式） -->
+    <color name="bg">#F5F5F7</color>
+    <color name="bg_top">#FFFFFF</color>
+    <color name="bg_bottom">#EFEFF3</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_2">#F2F2F7</color>
+    <color name="surface_3">#E8E8ED</color>
+
+    <!-- 文字 -->
+    <color name="text_primary">#1C1C1E</color>
+    <color name="text_secondary">#6E6E73</color>
+    <color name="text_tertiary">#8E8E93</color>
+
+    <!-- 分隔线 -->
+    <color name="separator">#E5E5EA</color>
+
+    <!-- 唯一强调色：鲜艳蓝 -->
+    <color name="accent">#007AFF</color>
+    <color name="accent_pressed">#0062CC</color>
+    <color name="accent_soft">#E5F1FF</color>
+
+    <!-- 语义色 -->
+    <color name="green">#34C759</color>
+    <color name="red">#FF3B30</color>
+    <color name="orange">#FF9500</color>
+
+    <!-- 气泡 -->
+    <color name="bubble_me">#007AFF</color>
+    <color name="bubble_me_text">#FFFFFF</color>
+    <color name="bubble_ai">#FFFFFF</color>
+    <color name="bubble_ai_text">#1C1C1E</color>
+
+    <!-- 阴影/玻璃 -->
+    <color name="shadow">#14000000</color>
+    <color name="glass">#B3FFFFFF</color>
+</resources>
